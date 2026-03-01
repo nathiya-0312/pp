@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day10 mini1</title>
+    <style>
+        .nav ul{
+            display: flex;
+            flex-direction: column;
+            background-color: lightcoral;
+            list-style: none;
+           
+        }
+        .nav a{
+            display: block;
+            padding: 15px 0;
+             text-decoration: none;
+            
+        }
+        @media(min-width:700px){
+.nav ul{
+    flex-direction: row;
+    justify-content: space-around;
+    background-color: lightgreen;
+    
+}
+.nav a{
+    padding: 5px 15px;
+}
+        }
+        
+    </style>
+</head>
+<body>
+    <nav class="nav">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Service</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Enquiry</a></li>
+        </ul>
+    </nav>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .page-layout{
+            display: flex;
+            flex-direction: column;
+            background-color: lightcoral;
+        }
+        main, aside{
+width: 100%;
+        }
+        aside a{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            text-decoration: none;
+           
+        }
+        @media(min-width:992px){
+            .page-layout{
+                flex-direction: row;
+                background-color: lightgreen;
+            }
+            main{
+                width:70%;
+            }
+            aside a{
+                flex-direction: row;
+                
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page-layout">
+        <main>
+        <h2>DASHBOARD</h2>
+        <h1>This is my page</h1>
+    </main>
+        <aside>
+            <h2>Sidebar</h2>
+            <a href="#"> Product</a>
+            <a href="#">Customer</a>
+            <a href="#">Shop</a>
+        </aside>
+    </div>
+</body>
+</html>

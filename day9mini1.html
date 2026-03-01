@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day9 minipjt1</title>
+    <style>
+       .calendar{
+    display: grid;   /* Step 1 */
+
+    /* Step 2 - Columns */
+    grid-template-columns: 100px 3fr;
+
+    /* Step 3 - Rows */
+    grid-template-rows: auto 1fr 1fr 1fr;
+
+    gap: 8px;   /* Step 5 small gap */
+
+    border: 2px solid black;
+    padding: 10px;
+    height: 300px;
+}
+
+/* Step 4 - Heading spans both columns */
+.date{
+    grid-column: 1 / 3;
+    text-align: center;
+    background: lightblue;
+    padding: 5px;
+}
+
+/* Styling */
+.calendar div{
+    padding: 10px;
+    background: lightblue;
+}
+    </style>
+</head>
+<body>
+   <div class="calendar">
+
+    <h3 class="date">Date: 14.10.2025</h3>
+
+    <div class="morning">Morning</div>
+    <div class="morning-details"> Study</div>
+
+    <div class="afternoon">Afternoon</div>
+    <div class="afternoon-details">Lunch</div>
+
+    <div class="evening">Evening</div>
+    <div class="evening-details">Movie</div>
+
+</div>
+</body>
+</html>
