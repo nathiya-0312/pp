@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>Login</h3>
+    <script>
+let email = "nathiyaravi@gmail.com";
+let password = "kural";
+let LoginValid = email && password;
+
+document.write("Login Valid:", LoginValid);
+</script>
+<h3>Eligibility check</h3>
+<script>
+    let age=16;
+    let hasid=true;
+    let eligible=(age >= 18 && hasid);
+    document.write("Eligibility:  ",eligible);
+    </script>
+    <h3>Exam result</h3>
+    <script>
+        let mark=45;
+        let grace=false;
+        let totalmark=(mark >= 35 || grace);
+        document.write("Total mark:  ", totalmark);
+    </script>
+    <h3>Access ctrl</h3>
+    <script>
+        let isadmin=true;
+        let ismanager=false;
+       let Accesscontrol=( isadmin|| ismanager);
+        document.write("access ctrl: ",Accesscontrol);
+    </script>
+    <h3>all field</h3>
+    <script>
+let allFieldsFilled = true;
+let termsChecked = false;
+
+let canSubmit = allFieldsFilled && termsChecked;
+
+document.write("Submit:", canSubmit);
+</script>
+<h3>Traffic ctrl</h3>
+<script>
+let signal = "green";
+let Stop = ((signal === "red") || (signal === "green"));
+document.write("Valid Signal:", Stop);
+</script>
+<h3>Offer eligibility</h3>
+<script>
+let isNewUser = true;
+let cartTotal = 400;
+let offerEligible = isNewUser && cartTotal > 500;
+document.write("Offer Eligible:", offerEligible);
+</script>
+<h3>OTP verified</h3>
+<script>
+let otpCorrect = true;
+let notExpired = true;
+let otpVerified = otpCorrect && notExpired;
+document.write("OTP Verified:", otpVerified);
+</script>
+<h3>password length</h3>
+<script>
+let passwordl= "kural3012";
+let len = passwordl.length;
+let hasNumber = true;
+let hasSpecial = true;
+let strongPassword = ((len >= 8) && (hasNumber && hasSpecial));
+document.write("Strong Password:", strongPassword);
+</script>
+<h3>Shop open/close</h3>
+<script>
+    let opentime=8.30;
+    let closetime=9.00;
+    let shop=(opentime>=9 && closetime<=9);
+    document.write("shop open/close time:  ",shop);
+</script>
+</body>
+</html>

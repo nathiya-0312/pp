@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Product Slider</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#f5f5f5;
+padding:40px;
+}
+
+.title{
+text-align:center;
+margin-bottom:40px;
+}
+
+/* main container */
+
+.slider-container{
+width:1220px;
+margin:auto;
+display:flex;
+gap:20px;
+align-items:flex-start;
+}
+
+/* fixed promo card */
+
+.promo{
+width:260px;
+background:white;
+border:1px solid #ddd;
+padding:10px;
+}
+
+.promo img{
+width:100%;
+height:150px;
+object-fit:cover;
+}
+
+.promo h3{
+margin:10px 0 5px;
+}
+
+/* slider area */
+
+.slider-wrapper{
+overflow:hidden;
+width:940px;
+position:relative;
+}
+
+.slider{
+display:flex;
+gap:20px;
+transition:0.5s;
+}
+
+/* product card */
+
+.card{
+width:180px;
+background:white;
+border:1px solid #ddd;
+padding:10px;
+text-align:left;
+position:relative;
+}
+
+.card img{
+width:100%;
+height:120px;
+object-fit:cover;
+}
+
+.card p{
+font-size:13px;
+}
+
+.star{
+color:gold;
+}
+
+.price{
+font-weight:bold;
+}
+
+/* arrow button */
+
+.arrow{
+position:absolute;
+top:40%;
+right:-20px;
+background:#1e5eff;
+color:white;
+border:none;
+width:40px;
+height:40px;
+border-radius:50%;
+cursor:pointer;
+font-size:18px;
+}
+
+</style>
+</head>
+<body>
+
+<h2 class="title">Top Rated Calming Products</h2>
+
+<div class="slider-container">
+
+<!-- Fixed First Card -->
+
+<div class="promo">
+
+<img src="https://images.unsplash.com/photo-1558788353-f76d92427f16">
+
+<h3>Stress-Free Summer</h3>
+
+<p>Keep your pup calm along all season</p>
+
+</div>
+
+
+<!-- Slider -->
+
+<div class="slider-wrapper">
+
+<div class="slider" id="slider">
+
+<div class="card">
+<img src="https://m.media-amazon.com/images/I/71+Z8q8R0UL.jpg">
+<p>Native Pet Calm Chews for Dogs</p>
+<div class="star">★★★★★</div>
+<p class="price">₹299</p>
+</div>
+
+<div class="card">
+<img src="https://m.media-amazon.com/images/I/71Zk+G6GZEL.jpg">
+<p>Zesty Paws Advanced Calming Bites</p>
+<div class="star">★★★★☆</div>
+<p class="price">₹309</p>
+</div>
+
+<div class="card">
+<img src="https://m.media-amazon.com/images/I/71rjR1Fh5gL.jpg">
+<p>VetIQ Calming - 60 Count</p>
+<div class="star">★★★★★</div>
+<p class="price">₹459</p>
+</div>
+
+<!-- card with arrow -->
+
+<div class="card" id="arrowCard">
+<img src="https://m.media-amazon.com/images/I/81W5dNJpXIL.jpg">
+<p>Pet Honesty Hemp Calming Soft Chews</p>
+<div class="star">★★★★☆</div>
+<p class="price">₹599</p>
+
+<button class="arrow" onclick="slideProducts()">❯</button>
+
+</div>
+
+<div class="card">
+<img src="https://m.media-amazon.com/images/I/71rjR1Fh5gL.jpg">
+<p>Dog Calming Treats</p>
+<div class="star">★★★★★</div>
+<p class="price">₹399</p>
+</div>
+
+<div class="card">
+<img src="https://m.media-amazon.com/images/I/71Zk+G6GZEL.jpg">
+<p>Relax Dog Supplement</p>
+<div class="star">★★★★☆</div>
+<p class="price">₹349</p>
+</div>
+
+<div class="card">
+<img src="https://m.media-amazon.com/images/I/81W5dNJpXIL.jpg">
+<p>Dog Anxiety Relief Chews</p>
+<div class="star">★★★★★</div>
+<p class="price">₹420</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<script>
+
+let moved = false;
+
+function slideProducts(){
+
+const slider = document.getElementById("slider");
+const arrowCard = document.getElementById("arrowCard");
+
+if(!moved){
+
+slider.style.transform = "translateX(-400px)";
+
+/* move arrow to 3rd card */
+
+const cards = slider.querySelectorAll(".card");
+cards[2].appendChild(arrowCard.querySelector("button"));
+
+moved = true;
+
+}
+
+}
+
+</script>
+
+</body>
+</html>

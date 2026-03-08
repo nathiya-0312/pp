@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Condition</title>
+</head>
+<body>
+     <h3>Even or ODD</h3>
+    <p id="result"></p>
+    <script>
+        let a=40;
+        if(a% 2 ==0){
+            document.getElementById("result").innerHTML= a + "<br> is Even";
+           
+        }
+        else{
+            document.getElementById("result").innerHTML= a + "<br> is odd";
+        }
+      
+    </script>
+     <h3>Number checking</h3>
+    <p id="output"></p>
+    <script>
+        let x=-17;
+        if(x > 0){
+            document.getElementById("output").innerHTML=(x + "<br> number is positive");
+        }
+        else if (x<0){
+              document.getElementById("output").innerHTML=(x + "<br> number is nagative");
+        }
+        else{
+             document.getElementById("output").innerHTML=(x + "<br> number is zero");
+        }
+    </script>
+    <h3>Check voting Eligibility</h3>
+    <p id="check"></p>
+    <script>
+        let age=12;
+        if(age >= 18){
+            document.getElementById("check").innerHTML=(age + "<br> Eligible for vote");
+        }
+        else{
+                document.getElementById("check").innerHTML=(age + "<br>  Not Eligible for vote");
+        }
+    </script>
+    <h3>Largest no</h3>
+    <p id="find"></p>
+    <script>
+        let p=43;
+        let q=23;
+        if(p >= q){
+            document.getElementById("find").innerHTML=( p + "<br> p is the largest no");
+        }
+        else if(p <= q){
+              document.getElementById("find").innerHTML=( q + "<br> q is the largest no");
+        }
+        else{
+             document.getElementById("find").innerHTML=( " both or Equal");
+        }
+    </script>
+    <h3>Check pass or fail</h3>
+    <p id="pass"></p>
+    <script>
+        let mark=15;
+        if(mark >=35){
+            document.getElementById("pass").innerHTML=(mark + "<br> pass");
+        }
+        else{
+             document.getElementById("pass").innerHTML=(mark + "<br> fail");
+        }
+    </script>
+    <h3>Largest 3 no</h3>
+    <p id="large"></p>
+
+<script>
+
+let m = 25;
+let n = 40;
+let c = 35;
+
+if(m > n && m > c){
+    document.getElementById("large").innerHTML = m + " is the Largest Number";
+}
+else if(n > m && n > c){
+    document.getElementById("large").innerHTML = n + " is the Largest Number";
+}
+else{
+    document.getElementById("large").innerHTML = c + " is the Largest Number";
+}
+
+</script>
+<h3>Grade calulator</h3>
+<p id="cal"></p>
+<script>
+
+let aa = 82;
+
+if(aa >= 90){
+    document.getElementById("cal").innerHTML = aa + "<br>Grade A";
+}
+else if(aa >= 75){
+    document.getElementById("cal").innerHTML = aa + "<br>Grade B";
+}
+else if(aa >= 50){
+    document.getElementById("cal").innerHTML = aa + "<br>Grade C";
+}
+else{
+    document.getElementById("cal").innerHTML = aa + "<br>Fail";
+}
+
+</script>
+<h3>Leap Year Checker</h3>
+<p id="year"></p>
+
+<script>
+
+let year = 2024;
+
+if((year % 4 == 0 && year % 100 != 0) || (year % 400 == 0)){
+    document.getElementById("year").innerHTML = year + "<br>Leap Year";
+}
+else{
+    document.getElementById("year").innerHTML = year + "<br>Not a Leap Year";
+}
+
+</script>
+<h3>Check Divisible by 5 and 11</h3>
+<p id="div"></p>
+
+<script>
+
+let num = 55;
+
+if(num % 5 == 0 && num % 11 == 0){
+    document.getElementById("div").innerHTML = num + "<br>Divisible by 5 and 11";
+}
+else{
+    document.getElementById("div").innerHTML = num + "<br>Not divisible by 5 and 11";
+}
+
+</script>
+<h3>Temperature checker</h3>
+<p id="temp"></p>
+<script>
+    let wea=48;
+    if(wea >= 35)
+{
+    document.getElementById("temp").innerHTML=( wea + "<br> weather is HOT");
+}
+else if(wea >= 20 && wea <= 35){
+     document.getElementById("temp").innerHTML=( wea + "<br> weather is normal");
+}
+else{
+     document.getElementById("temp").innerHTML=( wea + "<br> weather is cold");
+}
+</script>
+<h3>Check Entry Eligibility</h3>
+<p id="entry"></p>
+
+<script>
+let age1 = 20;
+let id = true;
+
+if(age1 >= 18 && id == true){
+    document.getElementById("entry").innerHTML = "Allow Entry";
+}
+else{
+    document.getElementById("entry").innerHTML = "Entry Not Allowed";
+}
+</script>
+<h3>Login Validation</h3>
+<p id="login"></p>
+
+<script>
+let username = "admin";
+let password = "1234";
+
+if(username == "admin" && password == "1234"){
+    document.getElementById("login").innerHTML = "Login Success";
+}
+else{
+    document.getElementById("login").innerHTML = "Login Failed";
+}
+</script>
+<h3>Check Number in Range</h3>
+<p id="range"></p>
+
+<script>
+let number = 145;
+
+if(number >= 1 && number <= 100){
+    document.getElementById("range").innerHTML = number + "<br>Number is between 1 and 100";
+}
+else{
+    document.getElementById("range").innerHTML = number + "<br>Number is outside the range";
+}
+</script>
+<h3>Simple Calculator</h3>
+<p id="ss"></p>
+
+<script>
+
+let aaa = 20;
+let bbb = 10;
+let op = "-";   
+
+if(op == "+"){
+    document.getElementById("ss").innerHTML = "Answer = " + (aaa + bbb);
+}
+else if(op == "-"){
+    document.getElementById("ss").innerHTML = "Answer = " + (aaa - bbb);
+}
+else if(op == "*"){
+    document.getElementById("ss").innerHTML = "Answer = " + (aaa * bbb);
+}
+else if(op == "/"){
+    document.getElementById("ss").innerHTML = "Answer = " + (aaa / bbb);
+}
+else{
+    document.getElementById("ss").innerHTML = "Invalid Operator";
+}
+
+</script>
+<h3>Discount Calculator</h3>
+<p id="dis"></p>
+
+<script>
+
+let purchase = 6000;
+let discount;
+
+if(purchase > 5000){
+    discount = purchase * 0.10;
+    document.getElementById("dis").innerHTML =
+    "Purchase Amount: " + purchase + "<br>Discount: " + discount;
+}
+else{
+    document.getElementById("dis").innerHTML =
+    "Purchase Amount: " + purchase + "<br>No Discount";
+}
+
+</script>
+<h3>Traffic Light System</h3>
+<p id="light"></p>
+
+<script>
+
+let light = "Green";   
+
+if(light == "Red"){
+    document.getElementById("light").innerHTML = "Stop";
+}
+else if(light == "Yellow"){
+    document.getElementById("light").innerHTML = "Wait";
+}
+else if(light == "Green"){
+    document.getElementById("light").innerHTML = "Go";
+}
+else{
+    document.getElementById("light").innerHTML = "Invalid Signal";
+}
+
+</script>
+<h3>Day Checker</h3>
+<p id="day"></p>
+
+<script>
+
+let day = "Sunday";   
+
+if(day == "Saturday" || day == "Sunday"){
+    document.getElementById("day").innerHTML = day + "<br>Weekend";
+}
+else{
+    document.getElementById("day").innerHTML = day + "<br>Weekday";
+}
+
+</script>
+<h3>Password Strength Check</h3>
+<p id="st"></p>
+
+<script>
+
+let password1 = "kural3012";
+
+if(length >= 8){
+    document.getElementById("st").innerHTML = "Strong Password";
+}
+else{
+    document.getElementById("st").innerHTML = "Weak Password";
+}
+
+</script>
+<h3>Electricity Bill Checker</h3>
+<p id="bill"></p>
+
+<script>
+
+let units = 350;
+
+if(units > 500){
+    document.getElementById("bill").innerHTML = units + "<br>High Bill";
+}
+else if(units >= 200 && units <= 500){
+    document.getElementById("bill").innerHTML = units + "<br>Medium Bill";
+}
+else{
+    document.getElementById("bill").innerHTML = units + "<br>Low Bill";
+}
+
+</script>
+<h3>Movie Ticket Price</h3>
+<p id="ticket"></p>
+
+<script>
+
+let agee = 65;
+let price = 200;
+
+if(agee < 12){
+    document.getElementById("ticket").innerHTML = "Child Ticket<br>Price: ₹" + price;
+}
+else if(agee >= 12 && agee < 60){
+    document.getElementById("ticket").innerHTML = "Adult Ticket<br>Price: ₹" + price;
+}
+else{
+    let discount = price * 0.10;
+    let finalprice = price - discount;
+    document.getElementById("ticket").innerHTML = agee + "<br>" +
+    "Senior Citizen Discount<br>Original Price: ₹" + price +
+    "<br>Discount: ₹" + discount +
+    "<br>Final Price: ₹" + finalprice;
+}
+
+</script>
+
+</script>
+</body>
+</html>

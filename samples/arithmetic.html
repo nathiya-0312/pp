@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>simple calculation</h3>
+    <script>
+        let a=20;
+        let b=30;
+         document.write("add :" + (c=a+b));document.write("<br>");
+          document.write("sub :" + (c=a-b));document.write("<br>");
+           document.write("mul :" + (c=a*b));document.write("<br>");
+            document.write("div :" + (c=a/b));document.write("<br>");
+    </script>
+<h3>GST</h3>
+<script>
+let amount = 1000;
+let gst = amount * 18 / 100;
+let total = amount + gst;
+document.write("GST:", gst);document.write("<br>");
+document.write("Total Amount:", total);document.write("<br>");
+</script>
+    <h3>Discount</h3>
+<script>
+    let aa=6000;
+    let bb=5/100; 
+    let totald=aa-(aa*bb);
+    document.write("output" + totald); 
+</script>
+    <h3>BMI cal</h3>
+    <script>
+let weight = 65;      
+let height = 1.7;     
+
+let bmi = weight / (height * height);
+
+document.write("BMI:", bmi);document.write("<br>");
+</script>
+<h3>Age cal</h3> 
+<script>
+    let ct=2026;
+    let br=1994;
+    let age=ct-br;
+    document.write("age:  " , age);
+</script>
+<h3>simple interest</h3>
+ <script>
+    let p=10000;
+    let n=2;
+    let r=0.3;
+    let sp=((p*n*r)/100);
+    let cp = p * (1 + r/100) ** n - p;
+    document.write("sp:   " , sp);document.write("<br>");
+       document.write("cp:   " , cp);
+ </script>
+ <h3>EB bill</h3>
+ <script>
+    let u=100;
+    let t=10;
+    let eb= u* t;
+    document.write("eb bill:  ", eb);document.write("<br>");
+ </script>
+ <h3>Average mark</h3>
+ <script>
+    let ta=98;
+    let en=86;
+    let ma=98;
+    let sc=88;
+    let ss=96;
+    let avg=((ta+en+ma+sc+ss)/5);
+    document.write("avg mark:  ", avg);document.write("<br>");
+ </script>
+ <h3>Time con</h3>
+ <script>
+let totalMinutes = 130;
+
+let hours = Math.floor(totalMinutes / 60);
+let minutes = totalMinutes % 60;
+
+document.write("Hours:", hours);document.write("<br>");
+document.write("Remaining Minutes:", minutes);document.write("<br>");
+</script>
+<h3>Currency con</h3>
+<script>
+let rup = 8300;
+let rate = 64;   
+
+let dollars = rup / rate;
+
+document.write("Dollars:", dollars);
+</script>
+    </script>
+</body>
+</html>
