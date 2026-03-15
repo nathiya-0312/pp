@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+#popup{
+    display:none;
+    width:300px;
+    padding:20px;
+    background:#eee;
+    border:1px solid black;
+
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+}
+
+.close{
+    position:absolute;
+    top:5px;
+    right:10px;
+    cursor:pointer;
+    font-size:18px;
+}
+</style>
+</head>
+
+<body>
+
+<button onclick="openPopup()">Open Popup</button>
+
+<div id="popup">
+    <span class="close" onclick="closePopup()">X</span>
+    <p>This popup appears in the center</p>
+</div>
+
+<script>
+function openPopup(){
+    document.getElementById("popup").style.display="block";
+}
+
+function closePopup(){
+    document.getElementById("popup").style.display="none";
+}
+</script>
+
+</body>
+</html>

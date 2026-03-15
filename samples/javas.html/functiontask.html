@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>paragraph display</h3>
+     <button onclick="show()">click</button>
+     <p id="msg"></p>
+    <script>
+       
+        function show(){
+            document.getElementById("msg").innerHTML="This is my page";
+        }
+    </script>
+    <h3>Text change</h3>
+    <button onclick="text()">click</button>
+    <h1 id="head">HTML</h1>
+    <script>
+        function  text(){
+            document.getElementById("head").innerHTML="JAVASCRIPT";
+        }
+    </script>
+    <h3>background color change</h3>
+    <button onclick="change()">click</button>
+    <script>
+        function change(){
+            document.body.style.backgroundColor = "purple";
+        }
+    </script>
+    <h3>Show and Hide Text</h3>
+
+<button onclick="showhide()">Click</button>
+
+<p id="text">This is a paragraph text.</p>
+
+<script>
+function showhide() {
+    document.getElementById("text").style.display = "none";
+}
+</script>
+<h3>Increase Counter</h3>
+
+<button onclick="increase()">Click</button>
+
+<h1 id="count">0</h1>
+
+<script>
+let c = 0;
+
+function increase(){
+    c++;
+    document.getElementById("count").innerHTML = c;
+}
+</script>
+<h3>Decrease Counter</h3>
+
+<button onclick="Decrease()">Click</button>
+
+<h1 id="count1">10</h1>
+
+<script>
+let c1 = 10;
+
+function Decrease(){
+    c1--;
+    document.getElementById("count1").innerHTML = c1;
+}
+</script>
+<h3>Toggle button text</h3>
+<button id="btn" onclick="toggle()">ON</button>
+
+<script>
+function toggle() {
+    let b = document.getElementById("btn");
+
+    if (b.innerHTML == "ON") {
+        b.innerHTML = "OFF";
+    } else {
+        b.innerHTML = "ON";
+    }
+}
+</script>
+<h3>Add Item to List</h3>
+
+<button onclick="addItem()">Add Item</button>
+
+<ul id="list">
+    <li>Item 1</li>
+</ul>
+
+<script>
+function addItem(){
+    let li = document.createElement("li");
+    li.innerHTML = "New Item";
+
+    document.getElementById("list").appendChild(li);
+}
+</script>
+<h3>Remove Element</h3>
+
+<button onclick="removeText()">Remove</button>
+
+<p id="para">This paragraph will be removed.</p>
+
+<script>
+function removeText(){
+    document.getElementById("para").remove();
+}
+</script>
+<h3>image change</h3>
+<button onclick="image()">Imagechange <br></button>
+<img id="ss" src="ana.jfif">
+<script>
+    function image(){
+        document.getElementById("ss"). src="lux.jfif";
+    }
+</script>
+<h3>addition fn</h3>
+<script>
+function add(a, b){
+    return a + b;
+}
+
+let result = add(5, 3);
+document.write(result);
+</script>
+<h3>check even or odd</h3>
+<script>
+function checkNumber(num){
+    if(num % 2 == 0){
+        return "Even Number";
+    }
+    else{
+        return "Odd Number";
+    }
+}
+
+let op= checkNumber(8);
+document.write(op);
+</script>
+<h3>find largest no</h3>
+<script>
+function largest(a, b, c){
+    if(a >= b && a >= c){
+        return a;
+    }
+    else if(b >= a && b >= c){
+        return b;
+    }
+    else{
+        return c;
+    }
+}
+
+let no = largest(10, 25, 15);
+document.write("Largest Number: " + no);
+</script>
+<h3>string length</h3>
+<script>
+function stringLength(str){
+    return str.length;
+}
+
+let length = stringLength("Java");
+document.write("String Length: " + length);
+</script>
+<h3>Reverse string</h3>
+<script>
+function reverseString(str){
+    return str.split("").reverse().join("");
+}
+
+let output = reverseString("hello");
+document.write("Reversed String: " + output);
+</script>
+<h3>factroial no</h3>
+<script>
+function factorial(n){
+    let fact = 1;
+
+    for(let i = 1; i <= n; i++){
+        fact = fact * i;
+    }
+
+    return fact;
+}
+
+let value = factorial(5);
+document.write("Factorial: " + value);
+</script>
+
+<script>
+function palindrome(word){
+    let rev = word.split("").reverse().join("");
+
+    if(word == rev){
+        return "Palindrome";
+    }
+    else{
+        return "Not Palindrome";
+    }
+}
+
+let value1 = palindrome("madam");
+document.write(value1);
+</script>
+<h3>simple interest</h3>
+<script>
+function simpleInterest(p, r, t){
+    return (p * r * t) / 100;
+}
+
+let interest = simpleInterest(1000, 5, 2);
+document.write("Simple Interest: " + interest);
+</script>
+<h3>array of sum</h3>
+<script>
+function arraySum(arr){
+    let sum = 0;
+
+    for(let i = 0; i < arr.length; i++){
+        sum = sum + arr[i];
+    }
+
+    return sum;
+}
+
+let numbers = [10, 20, 30, 40];
+let total = arraySum(numbers);
+
+document.write("Total Sum: " + total);
+</script>
+<h3>Celsius to Fahrenheit</h3>
+<script>
+function convertTemp(c){
+    return (c * 9/5) + 32;
+}
+
+let fahrenheit = convertTemp(25);
+document.write("Fahrenheit: " + fahrenheit);
+</script>
+<h3>Palindrome</h3>
+<script>
+function checkPalindrome(word){
+    let reverse = word.split("").reverse().join("");
+
+    if(word == reverse){
+        return "Palindrome";
+    }
+    else{
+        return "Not Palindrome";
+    }
+}
+
+let result1 = checkPalindrome("level");
+document.write(result1);
+</script>
+</body>
+</html>

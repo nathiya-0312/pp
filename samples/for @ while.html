@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>for loop</h1>
+    <h3>continue of no</h3>
+    <script>
+        let sum=0;
+        for(sum=0;sum<=20;sum++){
+            document.write("sum:" ,sum ,"<br>")
+        }
+    </script>
+   <h3>multiplication</h3>
+   <script>
+    let num=2;
+    for(i=1;i<=10;i++){
+   document.write(i + " x " + num + " = " + (num*i) + "<br>");
+    }
+   </script>
+   <h3>sum of no</h3>
+   <script>
+    let add=0;
+    for(let i=1;i<=10;i++){
+        add=add+i;
+    }
+    document.write(add,"<br>");
+   </script>
+<h3>OTP Generator</h3>
+<script>
+let otp = "";
+
+for(let i = 1; i <= 4; i++){
+    otp += Math.floor(Math.random() * 10);
+}
+
+document.write("Your OTP: " + otp);
+</script>
+<h1>while loop</h1>
+<h3>count down</h3>
+<script>
+    let count=5;
+    while(count>=1)
+{
+count--;
+document.write("count:",count,"<br>");
+}
+
+</script>
+<h3>password check</h3>
+<script>
+let password = "";
+
+while(password !== "1234"){
+    password = prompt("Enter Password:");
+}
+
+document.write("Login Successful");
+</script>
+<h3>Even no</h3>
+<script>
+let i = 1;
+
+while(i <= 20){
+    if(i % 2 == 0){
+        document.write(i + "<br>");
+    }
+    i++;
+}
+</script>
+
+</body>
+</html>

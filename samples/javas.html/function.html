@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+ 
+    <!-- <script>
+        function calculatearea (w,h){
+        const area = (w*h);
+    return area;
+    }
+    const result=calculatearea(10,5);
+    document.write(result);
+    </script> -->
+    <!-- <script>
+        function show(){
+            alert("button click");
+        }
+    </script> -->
+       <!-- <button onclick="show()">click</button>
+    <script>
+        function show(){
+             document.body.style.backgroundColor = "purple";
+        }
+    </script> -->
+    <button onclick="showPopup()">Click Me</button>
+
+<script>
+function showPopup(){
+    alert("Hello! This is a popup message");
+}
+</script>
+<h3>Button Click Counter</h3>
+
+<button onclick="countClick()">Click Me</button>
+
+<p id="result">Count: 0</p>
+
+<script>
+let count = 0;
+
+function countClick(){
+    count++;
+    document.getElementById("result").innerHTML = "Count: " + count;
+}
+</script>
+</body>
+</html>

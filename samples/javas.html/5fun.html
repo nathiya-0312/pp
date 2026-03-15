@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+#popup{
+    display:none;
+    width:200px;
+    height:100px;
+    background-color:lightblue;
+    text-align:center;
+    padding-top:30px;
+    border:1px solid black;
+
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+}
+</style>
+<body>
+    <h3>Show message</h3>
+    <button onclick="showMessage()">Click</button>
+
+<p id="msg"></p>
+
+<script>
+function showMessage(){
+    document.getElementById("msg").innerHTML="Welcome! My Page.";
+}
+</script>
+
+
+
+<h3>Button Click Counter</h3>
+
+<button onclick="countClick()">Click Me</button>
+
+<p id="result">Count: 0</p>
+
+<script>
+let count = 0;
+
+function countClick(){
+    count++;
+    document.getElementById("result").innerHTML = "Count: " + count;
+}
+</script>
+<button onclick="showPopup()">Show me</button>
+
+<div id="popup">
+    This Is My Page
+</div>
+
+<script>
+function showPopup(){
+    let colors=["red","blue","green","yellow","pink"];
+    let r=Math.floor(Math.random()*colors.length);
+
+    let p=document.getElementById("popup");
+    p.style.display="block";
+    p.style.backgroundColor=colors[r];
+}
+</script>
+<h3>Click Image to Change</h3>
+
+<img id="myImage" src="ana.jfif" width="100" onclick="changeImage()">
+
+<script>
+function changeImage(){
+    document.getElementById("myImage").src="lux.jfif";
+}
+
+</script>
+<!-- <button onclick="changeColor()">Change Color</button><br>
+
+<p id="text">JavaScript Function </p>
+
+<script>
+function changeColor(){
+    document.getElementById("text").style.color="lightpurple";
+}
+</script> -->
+<button onclick="changebackground()">Change Background</button>
+
+<script>
+function changebackground(){
+    document.body.style.backgroundColor = "lightgreen";
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>do...while</h1>
+<h3>OTP verification</h3>
+<script>
+let userword;
+
+do{
+    userword = prompt("Enter Password");
+}while(userword !== "admin123");
+
+document.write("Login Successful");
+</script>
+<h3>Guess the no</h3>
+<script>
+    let no=5;
+    let guess;
+    do{
+        guess=prompt("Enter the guess no:");
+    }
+    while(guess == no){
+
+        document.write("correct no");
+    }
+</script>
+<h3>multiplication table</h3>
+<script>
+
+let num = prompt("Enter a number");
+let i = 1;
+
+do{
+    document.write(i+ " x " + num + " = " + (num*i) + "<br>");
+    i++;
+}while(i <= 10);
+
+</script>
+</body>
+</html>

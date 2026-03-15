@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h4>Multiplication table</h4>
+    <script>
+        let num=6;
+        for(let i=1;i<=10;i++){
+            document.write(i + "X" + num + "="+ (num*i) + "<br>");
+        }
+    </script>
+    <h4>star pattern</h4>
+    <script>
+for(let i = 1; i <= 5; i++) {
+    for(let j = 1; j <= i; j++) {
+        document.write("* ");
+    }
+    document.write("<br>");
+}
+</script>
+<h4>Even and odd no </h4>
+<script>
+let even = "";
+let odd = "";
+
+for(let n = 1; n <= 100; n++){
+    if(n % 2 == 0){
+        even += n + " ";
+    }
+    else{
+        odd += n + " ";
+    }
+}
+
+document.write("Even Numbers: " + even + "<br>");
+document.write("Odd Numbers: " + odd);
+</script>
+<h4>Factroial cal</h4>
+<script>
+    let factno=6;
+    let fact=1;
+    for(i=1;i<=factno;i++)
+{
+    fact=fact*i;
+}
+document.write("factroial:" , fact , "<br>");
+</script>
+<h4>Prime no</h4>
+<script>
+let number = 9;
+let isPrime = true;
+
+for(let i = 2; i < number; i++){
+    if(number % i == 0){
+        isPrime = false;
+    }
+}
+
+if(isPrime){
+    document.write(number + " is Prime Number");
+}
+else{
+    document.write(number + " is Not Prime Number");
+}
+</script>
+<h4>sum of series</h4>
+<script>
+    let sum=0;
+    let n=5;
+    for(i=0; i<=n;i++){
+        sum=sum+i;
+       
+    }
+     document.write("sum of series:", sum, "<br>");
+</script>
+<h4>Reverse no</h4>
+<script>
+let no = 123456789;
+let reverse = 0;
+
+for(; no > 0; no = Math.floor(no / 10)){
+    let digit = no % 10;
+    reverse = reverse * 10 + digit;
+}
+
+document.write("Reversed Number: " + reverse);
+</script>
+ss
+</body>
+</html>

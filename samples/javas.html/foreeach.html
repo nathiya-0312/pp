@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Foreach loop</h1>
+    <h4>Average mark</h4>
+    <script>
+        let mark=[86 , 76,98 ,92,86];
+        let sum=0;
+        mark.forEach(function(mark){
+            sum=sum+mark;
+        });
+        document.write("Total Mark:" , sum ,"<br>");
+        let ave=sum/mark.length;
+        document.write("Average Mark: ", ave);
+    </script>
+    <h3>product prize</h3>
+    <script>
+        let product=["TV","Washing machine","Sobha"];
+        let price=[12000,35000,8000];
+        let som=0;
+        price.forEach(function(price,index){
+            document.write(product[index],":",price,"<br>");
+som=som+price;} );
+    document.write("Total price:", som,"<br>");
+    </script>
+    <h3>Print the list of E-mail</h3>
+    <script>
+        let email=["nathiyaravi@gmail.com","kamal.km@gmail.com","sathyaravi@gmail.com"];
+        email.forEach(function(email)
+    {
+        document.write("Print the Email:",email,"<br>");
+    }); 
+    </script>
+    <h3>Todo work</h3>
+    <script>
+let todos = [
+"Buy groceries",
+"Complete homework",
+"Go for a walk",
+"Go to sleep"
+];
+
+todos.forEach(function(task){
+    document.write(task + "<br>");
+});
+</script>
+<h3>Capitalize name</h3>
+<script>
+    let name=["ravi","kamal","sathya","nathiya"];
+    name.forEach(function(name){
+        document.write("Capitalize name:"+name.toLowerCase() + "<br>");
+    }
+
+);
+</script>
+<h3>student list</h3>
+<script>
+    let marks=[76,98,20,35,52];
+    let names=["ravi","kamal","sathya","nathiya","karthi"];
+    marks.forEach(function(marks,index)
+   
+{
+ if(marks>=50)
+ document.write("pass mark students:    ",names[index],    ":",  marks,"<br>");
+});
+</script>
+<h3>shoping card</h3>
+<script>
+let items = ["Mobile","Laptop","Headphone","Watch"];
+let prices = [15000,45000,2000,3000];
+
+items.forEach(function(prices,index){
+    document.write(prices + " : ₹" + items[index] + "<br>");
+});
+</script>
+</body>
+</html>
